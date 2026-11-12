@@ -1,0 +1,10 @@
+/.repo_migration.pbtxt
+/MIGRATION_REPORT.md
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
