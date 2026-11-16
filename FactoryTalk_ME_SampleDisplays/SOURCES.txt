@@ -1,0 +1,13 @@
+Where these files came from (downloaded 2026-11-16; keep local, do not commit)
+
+Export import/3 Filling.xml
+Export import/Graphical Data Representation.xml
+  FactoryTalk View ME 12 display exports (Gfx-ME12.xsd)
+  https://github.com/GabrielCH0/SAIOT_SCADAMIGRATOR at a3ec0fcafd0fc13910500b013434e2e2b0f8b5dd,
+  SAIOT_SCADAMIGRATOR/Archives/FTME/. The repository has no license.
+  No application folder or Images came with them, so images show as their names.
+
+Archive/Cell_01.apa
+  FactoryTalk View ME 10.0 application archive (password protected; the view lists its entries only)
+  https://github.com/Engenheiro-LucasLarrosa/studio5000-factorytalk-simulation at
+  60298cf036908430f3001c415c088b1af60705f9, HMI/Cell_01.apa. MIT license.

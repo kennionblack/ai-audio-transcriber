@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gfx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Gfx-ME12.xsd">
+    <displaySettings displayType="replace" securityCode="*" backColor="#F0F0F0" maximumTagUpdateRate="0.5" focusHighlightColor="#A0A0A4" disableFocusHighlight="false" width="634" height="451" displayNumber="1" disableInitialInputFocus="false" startupMacro="macroResetHelp" shutdownMacro="macroResetHelp" useGradientStyle="false" endColor="teal" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <timeAndDateDisplay name="TimeDateDisplay1" height="33" width="165" left="380" top="412" visible="true" wallpaper="false" isReferenceObject="true" linkSize="true" linkConnections="false" linkAnimations="linkWithoutExpression" linkBaseObject="GlobalObjectLibrary.TimeDateDisplay1" backColor="silver" foreColor="white" backStyle="solid" borderColor="navy" borderStyle="raised" borderUsesBackColor="true" borderWidth="2" patternColor="white" patternStyle="none" description="" blink="false" wordWrap="true" alignment="middleCenter" timeAndDateFormat="shortDateTime" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <panel name="Panel7" height="297" width="274" left="349" top="52" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" patternStyle="none" backColor="#E0E0E0" patternColor="white" blink="false" description="" borderColor="#E0E0E0" borderStyle="raised" borderWidth="3" borderUsesBackColor="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <panel name="Panel6" height="297" width="239" left="99" top="52" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" patternStyle="none" backColor="#E0E0E0" patternColor="white" blink="false" description="" borderColor="#E0E0E0" borderStyle="raised" borderWidth="3" borderUsesBackColor="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <panel name="Panel3" height="297" width="75" left="11" top="52" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" patternStyle="none" backColor="#E0E0E0" patternColor="white" blink="false" description="" borderColor="#E0E0E0" borderStyle="raised" borderWidth="3" borderUsesBackColor="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <multistateButton name="MultistatePushButton49" height="40" width="65" left="16" top="114" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" nextStateBasedOn="currentState" autoRepeatDelay="400" autoRepeatRate="1" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false" setLastStateId="11">
+        <states>
+            <state stateId="Error" backColor="#400000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Invalid&#xA;State" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 0&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 1&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="#8C0000" borderColor="blue" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 2&#xA;int1" color="white" backColor="blue" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="blue" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="#8C0000" borderColor="blue" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 3&#xA;int1" color="white" backColor="blue" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="blue" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="4" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 4&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="5" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 5&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="6" value="6" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 6&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="7" value="7" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 7&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="8" value="8" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 8&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="9" value="9" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 9&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="10" value="10" backColor="#8C0000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 10&#xA;int1" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="mem\int1"/>
+        </connections>
+    </multistateButton>
+    <returnToButton name="PreviousDisplayButton2" height="40" width="86" left="190" top="410" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="#8C0000" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" keyAssignment="F2">
+        <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="&lt; Previous&#xA;[F2]" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </returnToButton>
+    <gotoButton name="GotoDisplayButton14" height="40" width="86" left="280" top="410" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="#8C0000" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Animation I" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" keyAssignment="F3">
+        <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Next &gt;&#xA;[F3]" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </gotoButton>
+    <numericDisplay name="NumericDisplay9" height="40" width="65" left="16" top="224" visible="true" wallpaper="false" isReferenceObject="false" backColor="#8C0000" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="4" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="3" numberOfDigits="5" fillLeftWith="none" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="mem\int1"/>
+        </connections>
+    </numericDisplay>
+    <numericDisplay name="NumericDisplay1" height="40" width="65" left="16" top="285" visible="true" wallpaper="false" isReferenceObject="false" backColor="#008C00" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="4" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="3" numberOfDigits="5" fillLeftWith="none" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="mem\int2"/>
+        </connections>
+    </numericDisplay>
+    <interlockedButton name="InterLockedPushButton110" height="30" width="30" left="34" top="77" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="1" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <text name="Text5" height="16" width="22" left="37" top="207" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="true" alignment="topLeft" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="int1"/>
+    <text name="Text4" height="16" width="22" left="38" top="268" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="true" alignment="topLeft" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="int2"/>
+    <scale name="Scale20" height="108" width="204" left="129" top="101" visible="true" wallpaper="false" isReferenceObject="false" backColor="#8C0000" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="2" borderColor="navy" tickDirection="right" foreColor="black" lineStyle="solid" lineWidth="2" majorTicks="2" minorTicks="1" description="" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <gauge name="Gauge19" height="86" width="138" left="85" top="256" visible="true" wallpaper="false" isReferenceObject="false" backColor="#E0E0E0" backStyle="transparent" lineStyle="solid" lineWidth="1" needleWidth="2" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="#00D0D0" foreColor="black" legendColor="black" needleColor="black" showLegend="true" sweepStyle="fill" minValue="0" maxValue="10" majorTicks="3" minorTicks="1" digitsAfterDecimalPoint="0" description="" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" thresholdType="value" numberOfThresholds="2">
+        <threshold thresholdIndex="1" thresholdValue="5" fillColor="#0088C8" blink="false"/>
+        <threshold thresholdIndex="2" thresholdValue="8" fillColor="#0000C0" blink="false"/>
+        <connections>
+            <connection name="Value" expression="mem\int1"/>
+        </connections>
+    </gauge>
+    <barGraph name="BarGraph18" height="48" width="201" left="132" top="105" visible="true" wallpaper="false" isReferenceObject="false" backColor="silver" backStyle="solid" borderColor="black" borderStyle="raised" borderUsesBackColor="false" borderWidth="1" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="#784000" fillDirection="leftToRight" minValue="0" maxValue="10" thresholdType="value" numberOfThresholds="2">
+        <threshold thresholdIndex="1" thresholdValue="4" fillColor="#FF6800" blink="false"/>
+        <threshold thresholdIndex="2" thresholdValue="8" fillColor="#C0C000" blink="false"/>
+        <connections>
+            <connection name="Value" expression="mem\int1"/>
+        </connections>
+    </barGraph>
+    <trendPauseButton name="PausePenButton21" height="40" width="80" left="375" top="257" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="#8C0000" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" linkedObject="" sendPressTo="objectWithFocus">
+        <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Pause" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="true"/>
+    </trendPauseButton>
+    <trendNextPenButton name="NextPenButton22" height="40" width="80" left="375" top="301" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="#8C0000" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" linkedObject="" sendPressTo="objectWithFocus">
+        <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Next Pen" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </trendNextPenButton>
+    <activeX name="TrendObject5" height="154" width="264" left="355" top="94" visible="true" wallpaper="false" isReferenceObject="false" classId="{EC66E436-280E-11D4-AB9C-00C04F9915E3}" keyNavigation="true" focusHighlight="true">
+        <data progId="HMI.TrendObjectME.1" fileName="METXView.ocx" fileVersion="11.0.230.0" typeLibrary="{EC66E430-280E-11D4-AB9C-00C04F9915E3}" typeLibVersion="4.0" data="AAAEAEkbAADrDwAAAAAAAAwAAAD//v8BPwABAAAAAAAAAP/////IAAAAAAAAAAADUuMLkY/O&#xA;EZ3jAKoAS7hRAQAAAJABREIBAA1NUyBTYW5zIFNlcmlmAAAAAAAAAAABAAAAAAAAAP/+/wD/&#xA;/v8AANAHAAAAAAAA////AAIAAAABAAAA9QcAAAgA//8BAA0AQ1ZpZXdMaW5lSW5mbwMAAAAB&#xA;AAAAAAAAzwAAAE///v8A//7/AAAAAAAAAAAAAwAAAAEAAAD//v8UUgBTAFYAaQBlAHcAMwAy&#xA;AC4AQQBwAHAAbABpAGMAYQB0AGkAbwBuAP/+/wD//v8IbQBlAG0AXABpAG4AdAAxAP/+/wVQ&#xA;AGUAbgAgADEAIAEAAAD//v8A//7/CGQAYQB0AGEAbABvAGcAMQABgAMAAAABAAAAAAAAzwAA&#xA;AE///v8A//7/AAAAAAAAAAAAAwAAAAEAAAD//v8UUgBTAFYAaQBlAHcAMwAyAC4AQQBwAHAA&#xA;bABpAGMAYQB0AGkAbwBuAP/+/wD//v8IbQBlAG0AXABpAG4AdAAyAP/+/wVQAGUAbgAgADIA&#xA;IAEAAAD//v8A//7/CGQAYQB0AGEAbABvAGcAMQABgAMAAAABAAAAAAAAAAAAyEL//v8A//7/&#xA;AAAAAAAAAAAAAwAAAAEAAAD//v8UUgBTAFYAaQBlAHcAMwAyAC4AQQBwAHAAbABpAGMAYQB0&#xA;AGkAbwBuAP/+/wD//v8ScwB5AHMAdABlAG0AXABTAGUAYwBvAG4AZAAgACUAIAAxADAA//7/&#xA;BVAAZQBuACAAMwAgAQAAAP/+/wD//v8IZABhAHQAYQBsAG8AZwAxAAGAAwAAAAEAAAAAAAAA&#xA;AADIQv/+/wD//v8AAAAAAAAAAAADAAAAAQAAAP/+/xRSAFMAVgBpAGUAdwAzADIALgBBAHAA&#xA;cABsAGkAYwBhAHQAaQBvAG4A//7/AP/+/wD//v8FUABlAG4AIAA0ACABAAAA//7/AP/+/whk&#xA;AGEAdABhAGwAbwBnADEAAYADAAAAAQAAAAAAAAAAAMhC//7/AP/+/wAAAAAAAAAAAAMAAAAB&#xA;AAAA//7/FFIAUwBWAGkAZQB3ADMAMgAuAEEAcABwAGwAaQBjAGEAdABpAG8AbgD//v8A//7/&#xA;AP/+/wVQAGUAbgAgADUAIAEAAAD//v8A//7/CGQAYQB0AGEAbABvAGcAMQABgAMAAAABAAAA&#xA;AAAAAAAAyEL//v8A//7/AAAAAAAAAAAAAwAAAAEAAAD//v8UUgBTAFYAaQBlAHcAMwAyAC4A&#xA;QQBwAHAAbABpAGMAYQB0AGkAbwBuAP/+/wD//v8A//7/BVAAZQBuACAANgAgAQAAAP/+/wD/&#xA;/v8IZABhAHQAYQBsAG8AZwAxAAGAAwAAAAEAAAAAAAAAAADIQv/+/wD//v8AAAAAAAAAAAAD&#xA;AAAAAQAAAP/+/xRSAFMAVgBpAGUAdwAzADIALgBBAHAAcABsAGkAYwBhAHQAaQBvAG4A//7/&#xA;AP/+/wD//v8FUABlAG4AIAA3ACABAAAA//7/AP/+/whkAGEAdABhAGwAbwBnADEAAYADAAAA&#xA;AQAAAAAAAAAAAMhC//7/AP/+/wAAAAAAAAAAAAMAAAABAAAA//7/FFIAUwBWAGkAZQB3ADMA&#xA;MgAuAEEAcABwAGwAaQBjAGEAdABpAG8AbgD//v8A//7/AP/+/wVQAGUAbgAgADgAIAEAAAD/&#xA;/v8A//7/CGQAYQB0AGEAbABvAGcAMQANAAAAAgAAAAEAAAABAAAAAQAAAAAAAAAAAAAAAAAA&#xA;AAAAAAABAAAAAQAAAAAAAAABAAAAAQAAAAEAAAAAAAAACACAAAAAAECAAACAgAD/AP8A////&#xA;AAD//wD//wAAAIAAAMDAwAAAAAAABAAAAAMAAAAAAAAAAAAAAAAAIEEAAAAAAAAAAPADAAAA&#xA;AAAAAQAAAAAAAAAIAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAACAAAAAAAAAAA&#xA;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAA&#xA;AAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/////wAAAAAsAAAAAAAA&#xA;AAAAAAAAAAAACgAAAAEAAAALACEAAQEMALCdBHcAAAAAAAAAAICAgACAgIAA/+///v+///8c&#xA;MoFCAQAAALgDAABYMoFCAQAAALgDAAD//v8AAQAAAAEAAAAIAAAAAAAAAAAAAAAAAAAAAAAA&#xA;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAADoAwAAAAAAAAAAAABcAAAA9f///wAAAAAAAAAAAAAA&#xA;AAAAAAAAAAAAAAAAAAAAAAAAAAAA//7/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#xA;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAABAAAA//7/&#xA;FFIAUwBWAGkAZQB3ADMAMgAuAEEAcABwAGwAaQBjAGEAdABpAG8AbgD//v8A//7/AP/+/wEw&#xA;ACABAAAA//7/AP/+/wADAAAAAQAAAP/+/xRSAFMAVgBpAGUAdwAzADIALgBBAHAAcABsAGkA&#xA;YwBhAHQAaQBvAG4A//7/AP/+/wD//v8CMQAwACABAAAA//7/AP/+/wAAAAAAAAAAAP///wAA&#xA;AAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAP///wAyAAAAAAAAAAAAAAAAABAAAAAC&#xA;AAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAA&#xA;ABAAAAARAAAAAAAAeA=="/>
+        <connections>
+            <connection name="Pen 1" expression="mem\int1"/>
+            <connection name="Pen 2" expression="mem\int2"/>
+            <connection name="Pen 3" expression="system\Second % 10"/>
+            <connection name="Minimum" expression="0"/>
+            <connection name="Maximum" expression="10"/>
+        </connections>
+    </activeX>
+    <text name="Text6" height="16" width="180" left="129" top="55" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="false" alignment="topCenter" fontFamily="Tahoma" fontSize="10" bold="true" italic="false" underline="false" strikethrough="false" caption="Graphing"/>
+    <text name="Text7" height="16" width="200" left="390" top="57" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="false" alignment="topCenter" fontFamily="Tahoma" fontSize="10" bold="true" italic="false" underline="false" strikethrough="false" caption="Trending &amp; Data Logging"/>
+    <barGraph name="BarGraph8" height="48" width="201" left="132" top="157" visible="true" wallpaper="false" isReferenceObject="false" backColor="silver" backStyle="solid" borderColor="black" borderStyle="raised" borderUsesBackColor="false" borderWidth="1" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="#004000" fillDirection="leftToRight" minValue="0" maxValue="10" thresholdType="value" numberOfThresholds="2">
+        <threshold thresholdIndex="1" thresholdValue="4" fillColor="olive" blink="false"/>
+        <threshold thresholdIndex="2" thresholdValue="8" fillColor="#008C00" blink="false"/>
+        <connections>
+            <connection name="Value" expression="mem\int2"/>
+        </connections>
+    </barGraph>
+    <text name="Text8" height="16" width="22" left="105" top="122" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="true" alignment="topLeft" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="int1"/>
+    <text name="Text9" height="16" width="22" left="105" top="175" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="true" alignment="topLeft" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="int2"/>
+    <text name="Text10" height="16" width="160" left="151" top="217" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="false" alignment="topCenter" fontFamily="Tahoma" fontSize="10" bold="true" italic="false" underline="false" strikethrough="false" caption="Gauging"/>
+    <multistateButton name="MultistatePushButton4" height="40" width="65" left="16" top="159" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" nextStateBasedOn="currentState" autoRepeatDelay="400" autoRepeatRate="1" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false" setLastStateId="11">
+        <states>
+            <state stateId="Error" backColor="#004000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Invalid&#xA;State" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 0&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 1&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 2&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 3&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="4" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 4&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="5" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 5&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="6" value="6" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 6&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="7" value="7" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 7&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="8" value="8" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 8&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="9" value="9" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 9&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="10" value="10" backColor="#008C00" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="St. 10&#xA;int2" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="mem\int2"/>
+        </connections>
+    </multistateButton>
+    <interlockedButton name="InterLockedPushButton1" height="30" width="30" left="302" top="71" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="2" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <interlockedButton name="InterLockedPushButton11" height="30" width="30" left="304" top="236" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="3" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <gauge name="Gauge12" height="87" width="138" left="210" top="256" visible="true" wallpaper="false" isReferenceObject="false" backColor="#E0E0E0" backStyle="transparent" lineStyle="solid" lineWidth="1" needleWidth="2" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="#40FF10" foreColor="black" legendColor="black" needleColor="black" showLegend="true" sweepStyle="fill" minValue="0" maxValue="10" majorTicks="3" minorTicks="1" digitsAfterDecimalPoint="0" description="" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" thresholdType="value" numberOfThresholds="2">
+        <threshold thresholdIndex="1" thresholdValue="5" fillColor="#00C000" blink="false"/>
+        <threshold thresholdIndex="2" thresholdValue="8" fillColor="#008C00" blink="false"/>
+        <connections>
+            <connection name="Value" expression="mem\int2"/>
+        </connections>
+    </gauge>
+    <text name="Text11" height="16" width="22" left="143" top="250" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="true" alignment="topLeft" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="int1"/>
+    <text name="Text12" height="16" width="22" left="269" top="250" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#E0E0E0" foreColor="#000058" wordWrap="true" sizeToFit="true" alignment="topLeft" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="int2"/>
+    <interlockedButton name="InterLockedPushButton131" height="30" width="30" left="572" top="79" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="4" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <interlockedButton name="InterLockedPushButton13" height="30" width="30" left="460" top="262" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="6" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <interlockedButton name="InterLockedPushButton6" height="30" width="30" left="532" top="284" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="5" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <maintainedButton name="MaintainedPushButton4" height="20" width="120" left="10" top="407" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" nextStateBasedOn="valueControl" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false" keyAssignment="F1">
+        <states>
+            <state stateId="Error" backColor="#F0F0F0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Disable Help [F1]" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Enable Help [F1]" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="mem\VisHelp"/>
+        </connections>
+    </maintainedButton>
+    <interlockedButton name="InterLockedPushButton18" height="20" width="120" left="10" top="428" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" buttonValue="100" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Reset Help" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#F0F0F0" borderColor="#F0F0F0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <interlockedButton name="InterLockedPushButton2" height="30" width="30" left="460" top="305" visible="true" wallpaper="false" isReferenceObject="false" audio="false" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="circle" touch="true" buttonValue="7" currentStateId="0" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <states>
+            <state stateId="0" backColor="#C0C000" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="?" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Value" expression="MultiState2"/>
+        </connections>
+    </interlockedButton>
+    <moveLeftKey name="MoveLeftButton1" height="30" width="30" left="500" top="284" visible="true" wallpaper="false" isReferenceObject="false" autoRepeatDelay="400" autoRepeatRate="0" audio="true" blink="false" description="" highlightColor="lime" shape="rectangle" linkedObject="" sendPressTo="objectWithFocus" horizontalMargin="0" verticalMargin="0" touch="true" borderColor="navy" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" backStyle="solid" backColor="silver" patternColor="white" patternStyle="none" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <caption caption="" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="ARROWLF" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </moveLeftKey>
+    <moveRightKey name="MoveRightButton2" height="30" width="30" left="564" top="284" visible="true" wallpaper="false" isReferenceObject="false" autoRepeatDelay="400" autoRepeatRate="0" audio="true" blink="false" description="" highlightColor="lime" shape="rectangle" linkedObject="" sendPressTo="objectWithFocus" horizontalMargin="0" verticalMargin="0" touch="true" borderColor="navy" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" backStyle="solid" backColor="silver" patternColor="white" patternStyle="none" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <caption caption="" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="ARROWRT" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </moveRightKey>
+    <moveDownKey name="MoveDownButton3" height="30" width="30" left="532" top="315" visible="true" wallpaper="false" isReferenceObject="false" autoRepeatDelay="400" autoRepeatRate="0" audio="true" blink="false" description="" highlightColor="lime" shape="rectangle" linkedObject="" sendPressTo="objectWithFocus" horizontalMargin="0" verticalMargin="0" touch="true" borderColor="navy" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" backStyle="solid" backColor="silver" patternColor="white" patternStyle="none" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <caption caption="" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="ARROWDN" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </moveDownKey>
+    <moveUpKey name="MoveUpButton4" height="30" width="30" left="532" top="253" visible="true" wallpaper="false" isReferenceObject="false" autoRepeatDelay="400" autoRepeatRate="0" audio="true" blink="false" description="" highlightColor="lime" shape="rectangle" linkedObject="" sendPressTo="objectWithFocus" horizontalMargin="0" verticalMargin="0" touch="true" borderColor="navy" borderStyle="raised" borderUsesBackColor="true" borderWidth="3" backStyle="solid" backColor="silver" patternColor="white" patternStyle="none" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <caption caption="" fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="ARROWUP" alignment="middleCenter" backStyle="transparent" color="white" backColor="silver" scaled="false" blink="false"/>
+    </moveUpKey>
+    <shutdownButton name="ShutdownButton1" height="40" width="70" left="560" top="410" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="#8C0000" backStyle="solid" borderStyle="raised" borderUsesBackColor="true" borderWidth="2" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false" keyAssignment="F4">
+        <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Exit&#xA;[F4]" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </shutdownButton>
+    <multistateIndicator name="MultistateIndicator2" height="51" width="619" left="10" top="354" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" borderStyle="inset" borderUsesBackColor="true" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="7" captionOnBorder="false" setLastStateId="8">
+        <states>
+            <state stateId="Error" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="1" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Use the buttons below to manipulate tag values that control the objects on the right." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="2" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Graphing.  This allows creation of bar graphs." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="3" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Gauging.  Creates a value &quot;odometer.&quot; &#xA;This functionality may be duplicated using rotation animation." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="4" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Trending.  Allows data plotting with data vs. time (shown) or data vs. data plots.&#xA;Data Logging allows you to store historical data." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="5" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Scrolling Buttons.  These buttons allow you to scroll up, down, left, and right on the trend.&#xA;Note that the trend automatically pauses when you scroll left or right." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="6" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Pause.  This button pauses/resumes the scrolling of the trend with time." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="6" value="7" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Next Pen.  This buttons allows you to change the y-axis legend on the trend object that currently has focus to its subsequent pen." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="7" value="100" backColor="#E0E0E0" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Tahoma" fontSize="10" bold="false" italic="false" underline="false" strikethrough="false" caption="Please click one of the &quot;?&quot; buttons to receive help." color="black" backColor="#E0E0E0" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <animations>
+            <animateVisibility expression="mem\VisHelp" expressionTrueState="invisible"/>
+        </animations>
+        <connections>
+            <connection name="Indicator" expression="MultiState2"/>
+        </connections>
+    </multistateIndicator>
+    <group name="Group1" visible="true" wallpaper="false" isReferenceObject="false">
+        <panel name="Panel1" height="44" width="624" left="4" top="4" visible="true" isReferenceObject="false" backStyle="solid" patternStyle="none" backColor="silver" patternColor="white" blink="false" description="" borderColor="#8C0000" borderStyle="raised" borderWidth="2" borderUsesBackColor="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+        <text name="Text1" height="34" width="470" left="77" top="10" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" fontSize="22" bold="true" italic="false" underline="false" strikethrough="false" caption="FactoryTalk View Machine Edition"/>
+    </group>
+</gfx>
