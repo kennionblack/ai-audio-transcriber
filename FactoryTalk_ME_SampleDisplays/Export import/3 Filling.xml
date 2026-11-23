@@ -3084,4 +3084,31 @@
     </group>
     <image name="Image2" height="72" width="791" left="3" top="498" visible="true" wallpaper="false" isReferenceObject="false" imageBackStyle="solid" imageBackColor="navy" imageColor="white" imageBlink="false" description="" imageName="nav bar"/>
     <image name="Image3" height="98" width="160" left="595" top="48" visible="true" wallpaper="false" isReferenceObject="false" imageBackStyle="solid" imageBackColor="#580058" imageColor="white" imageBlink="false" description="" imageName="soda flavour"/>
+    <multistateIndicator name="MultistateIndicator1" height="40" width="160" left="595" top="150" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" borderStyle="inset" borderUsesBackColor="true" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="3" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="gray" borderColor="black" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial Unicode MS" fontSize="12" bold="true" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="gray" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="black" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#391F69" borderColor="black" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial Unicode MS" fontSize="14" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="#391F69" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="black" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#FFC080" borderColor="black" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial Unicode MS" fontSize="14" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="#FFC080" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="black" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="#EFCE10" borderColor="black" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial Unicode MS" fontSize="14" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="#EFCE10" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="black" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="#FF8000" borderColor="black" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial Unicode MS" fontSize="14" bold="true" italic="false" underline="false" strikethrough="false" caption="Fanta" color="white" backColor="#FF8000" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="black" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{::[PLC1]Program:FillerD.ProductColor}"/>
+        </connections>
+    </multistateIndicator>
 </gfx>
